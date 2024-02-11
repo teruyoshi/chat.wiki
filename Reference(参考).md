@@ -6,4 +6,5 @@
 ### compose
 - [雰囲気でDocker Composeを触っている状態から脱するために調べたこと（2023）](https://synamon.hatenablog.com/entry/2023/03/17/125933)
 ### Building the front end
+- [DockerでReact + TypeScript + Viteの開発環境を構築し、Storybookを導入するまでの手順](https://yurupro.cloud/3322/)
 - [Vite + React環境をDockerで構築する](https://zenn.dev/sg4k0/articles/1da799501d2018)
