@@ -7,6 +7,7 @@
 - [雰囲気でDocker Composeを触っている状態から脱するために調べたこと（2023）](https://synamon.hatenablog.com/entry/2023/03/17/125933)
 ## multi-stage build
 - [Dockerのマルチステージビルドでimageを軽量化する](https://zenn.dev/hakshu/articles/docker-multi-stage-build)
+- [Docker Composeでdocker multi stage buildをつかってみた](https://qiita.com/yuya_sega/items/a20dcb9bddd0fc46d3ad)
 ### Building the front end
 - [Node.js Docker baseイメージには alpine < distroless < ubuntu+slim 構成がよさそう](https://zenn.dev/jrsyo/articles/e42de409e62f5d)
 - [DockerでReact + TypeScript + Viteの開発環境を構築し、Storybookを導入するまでの手順](https://yurupro.cloud/3322/)
