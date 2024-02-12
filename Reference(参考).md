@@ -8,5 +8,6 @@
 ## multi-stage build
 - [Dockerのマルチステージビルドでimageを軽量化する](https://zenn.dev/hakshu/articles/docker-multi-stage-build)
 ### Building the front end
+- [Node.js Docker baseイメージには alpine < distroless < ubuntu+slim 構成がよさそう](https://zenn.dev/jrsyo/articles/e42de409e62f5d)
 - [DockerでReact + TypeScript + Viteの開発環境を構築し、Storybookを導入するまでの手順](https://yurupro.cloud/3322/)
 - [Vite + React環境をDockerで構築する](https://zenn.dev/sg4k0/articles/1da799501d2018)
