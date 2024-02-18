@@ -26,6 +26,7 @@
 
 ## pair programming
 - [パターン別でみるペアプロの効果](https://qiita.com/gohandesuyo/items/0deff81dca65cf5d34d4)
+- [ペアプロを極めて最強の開発チームをつくる（1/4）ペアの組み方（翻訳）](https://techracho.bpsinc.jp/hachi8833/2020_03_19/89692)
 
 ## Scrum
 - [Q. スクラム未経験者がチームに加わるときに、どうオンボーディングするとよいでしょうか？](https://www.ryuzee.com/faq/0086/)
