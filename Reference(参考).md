@@ -1,3 +1,6 @@
+## Learning
+- [有名企業のエンジニア向け研修資料まとめ](https://qiita.com/KNR109/items/f3268b311e11d5b821c0)
+
 ## Front end
 ### Build tools
 - [2024年第1四半期ビルドツール探訪](https://zenn.dev/ssssota/articles/e59cf5adaf97ce)
