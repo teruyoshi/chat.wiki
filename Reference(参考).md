@@ -29,3 +29,4 @@
 
 ## Scrum
 - [Q. スクラム未経験者がチームに加わるときに、どうオンボーディングするとよいでしょうか？](https://www.ryuzee.com/faq/0086/)
+- [なぜスクラムチームの開発者が複数チームを兼任しないほうがよいのか](https://www.ryuzee.com/contents/blog/14558)
