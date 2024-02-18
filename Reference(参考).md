@@ -26,3 +26,6 @@
 
 ## pair programming
 - [パターン別でみるペアプロの効果](https://qiita.com/gohandesuyo/items/0deff81dca65cf5d34d4)
+
+## Scrum
+- [Q. スクラム未経験者がチームに加わるときに、どうオンボーディングするとよいでしょうか？](https://www.ryuzee.com/faq/0086/)
