@@ -41,3 +41,4 @@
 
 ## VSCode or Cursor
 - [チームで推奨するVSCode拡張機能を共有するtips](https://future-architect.github.io/articles/20200828/)
+- [Linux 用 Windows サブシステムで Visual Studio Code の使用を開始する](https://learn.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-vscode)
