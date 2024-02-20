@@ -3,6 +3,9 @@
 ### Roadmap
 - [Frontend Developer](https://roadmap.sh/frontend)
 
+## WSL
+- [【WSL2】Ubuntu 20.04.4 LTS を 22.04 LTS へアップグレードした](https://zenn.dev/ryuu/articles/upgrade-ubuntu2204-wsl)
+
 ## Front end
 ### Build tools
 - [2024年第1四半期ビルドツール探訪](https://zenn.dev/ssssota/articles/e59cf5adaf97ce)
