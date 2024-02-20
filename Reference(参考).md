@@ -38,3 +38,6 @@
 ## Scrum
 - [Q. スクラム未経験者がチームに加わるときに、どうオンボーディングするとよいでしょうか？](https://www.ryuzee.com/faq/0086/)
 - [なぜスクラムチームの開発者が複数チームを兼任しないほうがよいのか](https://www.ryuzee.com/contents/blog/14558)
+
+## VSCode or Cursor
+- [チームで推奨するVSCode拡張機能を共有するtips](https://future-architect.github.io/articles/20200828/)
