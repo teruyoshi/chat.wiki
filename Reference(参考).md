@@ -32,6 +32,7 @@
 - [DockerでReact + TypeScript + Viteの開発環境を構築し、Storybookを導入するまでの手順](https://yurupro.cloud/3322/)
 - [Vite + React環境をDockerで構築する](https://zenn.dev/sg4k0/articles/1da799501d2018)
 - [Vite + Vue3 + Docker  環境構築 手順](https://zenn.dev/iloveomelette/scraps/da45d505ffaefc)
+- [DockerでNode.js環境構築する際、コンテナ生成時にpackage.jsonからパッケージを展開する方法](https://qiita.com/YamaDash82/items/78b8caee64cf575fdbdc)
 ### name space
 - [ユーザ名前空間でコンテナを分離](https://docs.docker.jp/v19.03/engine/security/userns-remap.html)
 
