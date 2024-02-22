@@ -48,3 +48,4 @@
 - [チームで推奨するVSCode拡張機能を共有するtips](https://future-architect.github.io/articles/20200828/)
 - [Linux 用 Windows サブシステムで Visual Studio Code の使用を開始する](https://learn.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-vscode)
 - [React開発効率を3倍にするVS Code拡張機能&環境設定](https://qiita.com/newt0/items/b7810fb38c339ec5e4a7)
+- [VSCodeおすすめ設定大公開！！おすすめ拡張機能も](https://qiita.com/papi_tokei/items/c639dc7d1e0f5ad68a74)
