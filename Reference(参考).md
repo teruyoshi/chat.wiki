@@ -49,3 +49,4 @@
 - [Linux 用 Windows サブシステムで Visual Studio Code の使用を開始する](https://learn.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-vscode)
 - [React開発効率を3倍にするVS Code拡張機能&環境設定](https://qiita.com/newt0/items/b7810fb38c339ec5e4a7)
 - [VSCodeおすすめ設定大公開！！おすすめ拡張機能も](https://qiita.com/papi_tokei/items/c639dc7d1e0f5ad68a74)
+- [2021/4 Visual Studio Code のおすすめ設定 (settings.json)](https://www.cview.co.jp/cvcblog/2021.04.20.dYMmFSxAihNBwoEkCys_X)
