@@ -23,6 +23,7 @@
 ## Docker
 ### compose
 - [雰囲気でDocker Composeを触っている状態から脱するために調べたこと（2023）](https://synamon.hatenablog.com/entry/2023/03/17/125933)
+- [docker-composeでコンテナの初回起動時に特定の処理を行う方法](https://qiita.com/oskamathis/items/6ef1e9765616a9315deb)
 ### multi-stage build
 - [Dockerのマルチステージビルドでimageを軽量化する](https://zenn.dev/hakshu/articles/docker-multi-stage-build)
 - [Docker Composeでdocker multi stage buildをつかってみた](https://qiita.com/yuya_sega/items/a20dcb9bddd0fc46d3ad)
